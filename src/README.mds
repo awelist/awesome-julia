@@ -1,41 +1,64 @@
-doc "Awesome Name" {
+doc "Awesome Julia" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/655452701.svg)](https://doi.org/10.5281/zenodo.19680477) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | > A curated list of awesome resources, libraries, tools, and tips for Julia programming.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Julia Official Website](https://julialang.org/): The official website of the Julia programming language.
+    | - [Julia Documentation](https://docs.julialang.org/): Official documentation for Julia programming language.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Learning Julia" {
+    | - [JuliaAcademy](https://juliaacademy.com/): Interactive online courses to learn Julia.
+    | - [JuliaBox](https://juliabox.com/): Online platform for running Julia notebooks in the cloud.
+    | - [Julia Programming for Nervous Beginners](https://ucidatascienceinitiative.github.io/IntroToJulia/): A beginner-friendly introduction to Julia.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Packages and Libraries" {
+    | - [JuliaHub](https://juliahub.com/): A central hub for discovering and exploring Julia packages.
+    | - [JuliaStats](https://juliastats.org/): A collection of statistics and machine learning packages for Julia.
+    | - [Plots.jl](https://github.com/JuliaPlots/Plots.jl): A powerful plotting library for Julia.
+    | - [DataFrames.jl](https://github.com/JuliaData/DataFrames.jl): A library for working with tabular data in Julia.
+    | - [JuMP](https://github.com/JuliaOpt/JuMP.jl): A modeling language for mathematical optimization in Julia.
+  }
+
+  section "Tools and IDEs" {
+    | - [Julia VS Code](https://www.julia-vscode.org/): Julia extension for Visual Studio Code.
+    | - [Juno](https://junolab.org/): An IDE for Julia based on Atom.
+    | - [Pluto.jl](https://github.com/fonsp/Pluto.jl): Reactive notebooks for Julia.
+    | - [Revise.jl](https://github.com/timholy/Revise.jl): A package for code reloading in Julia.
+  }
+
+  section "Online Communities" {
+    | - [Julia Discourse](https://discourse.julialang.org/): Official Julia discussion forum.
+    | - [JuliaLang Slack](https://julialang.org/slack/): Julia community Slack workspace.
+    | - [Julia Programming Language - Reddit](https://www.reddit.com/r/Julia/): The official subreddit for Julia programming.
+  }
+
+  section "Blogs and Tutorials" {
+    | - [Julia Blog](https://julialang.org/blog/): Official blog for Julia language updates and announcements.
+    | - [The Julia Language Blog](https://julialang.org/blog/): Blog featuring articles and tutorials on Julia programming.
+  }
+
+  section "Books" {
+    | - [Julia High Performance](https://www.packtpub.com/product/julia-high-performance/9781788298117): A comprehensive guide to performance optimization in Julia.
+    | - [Deep Learning with Julia](https://www.manning.com/books/deep-learning-with-julia): A practical guide to deep learning using Julia.
   }
 
   section "Contribute" {
@@ -45,17 +68,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
